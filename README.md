@@ -157,7 +157,7 @@ USER appuser
 **Prerequisites:** Docker and Docker Compose installed.
 
 ```bash
-git clone https://github.com/Heyyprakhar1/microservices-ecommerce-devsecops.git
+git clone https://github.com/Ayushrai001/E-commerce-Shop-MultiTier.git
 cd microservices-ecommerce-devsecops
 docker compose up --build -d
 ```
@@ -170,7 +170,7 @@ All three services and MySQL start automatically. `init.sql` creates the three d
 # Register
 curl -X POST http://localhost:5001/api/auth/register \
   -H "Content-Type: application/json" \
-  -d '{"username":"prakhar","email":"p@test.com","password":"test123"}'
+  -d '{"username":"Ayush","email":"p@test.com","password":"test123"}'
 
 # Login
 TOKEN=$(curl -s -X POST http://localhost:5001/api/auth/login \
@@ -248,9 +248,6 @@ microservices-ecommerce-devsecops/
 
 <div align="center">
 
-**Built by [Prakhar Srivastava](https://github.com/Heyyprakhar1)**
-· [Portfolio](https://prakharsrivastavadevops.netlify.app/)
-· [LinkedIn](https://linkedin.com/in/heyyprakhar1)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:326CE5,100:2496ED&height=100&section=footer&text=Not%20a%20tutorial%20project&fontSize=20&fontColor=ffffff&fontAlignY=65&desc=Built%20to%20break%2C%20debug%2C%20and%20understand%20why.&descSize=12&descColor=d0e8ff&descAlignY=85" width="100%"/>
 
