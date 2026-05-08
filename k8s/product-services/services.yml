@@ -1,0 +1,14 @@
+kind: Service
+apiVersion: v1
+
+metadata:
+  name: prod-svc
+  namespace: online-shop-ns
+
+spec:
+  selector:
+    app: prod
+  ports:
+    - port: 5002
+      targetPort: 5002
+  type: ClusterIP
